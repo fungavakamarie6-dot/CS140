@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf2;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #754c35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #e8c9a0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+nav a {
+    color: lightsalmon;
+    text-decoration: none;
+    padding: 12px 15px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.actives {
+    background-color: bisque;
+    color:#fffaf2;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    color:blueviolet;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.dish-image {
+    width: 100%;
+    max-width: 550px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: aliceblue;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+th, td {
+    border: 1px solid #e8c9a0;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: white;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #754c35;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 8px 0 15px;
+    border 1px solid black;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #754c35;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color:bisque;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media screen and (max-width: 600px) {
+    nav{
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        border-bottom: 1px solid black;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#formResponse {
+    margin-top: 15px;
+    font-weight: bold;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact us and share your thoughts about Tongan food and culture.">
+    <title>Tongan Food Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tongan Food & Feasts</h1>
+        <p>Discover the food, traditions, and culture of Tonga</p>
+    </header>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="dish.html">Traditional Dishes</a>
+        <a href="cooking.html">Cooking Methods</a>
+        <a href="celebration.html">Feasts & Celebrations</a>
+        <a href="nowadays.html">Food Today</a>
+        <a href="fare.html" class="active">Contact</a>
+    </nav>
+
+    <main>
+        <h2>Contact Us</h2>
+        <p>Thank you for visiting our page and we hope you enjoyed learning about Tongan food, cooking methods, and traditions. Use the form below to share your thoughts and feedback about your favorite Tongan dish. Feel free to suggest a traditional Tongan dish we haven't include and we'll be happy to help.</p>
+
+        <h2>Share Your Thoughts</h2>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="favorite">Favorite Tongan Food:</label>
+
+                <select id="favorite" name="favorite" required>
+                    <option value="">Choose a dish</option>
+                    <option value="Lu Pulu">Lu Pulu</option>
+                    <option value="Ota Ika">Ota Ika</option>
+                    <option value="Faikakai">Faikakai</option>
+                    <option value="Puaka Tunu">Puaka Tunu</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea name="message" id="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit">Send a Message</button>
+            <p id="formResponse"></p>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Marie Fungavaka</p>
+    </footer>
+
+      <script>
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+
+            document.getElementById("formResponse").textContent =
+                "Thank you, " + name + "! Your message has been received.";
+
+            document.getElementById("contactForm").reset();
+        });
+    </script>
+</body>
+</html>
