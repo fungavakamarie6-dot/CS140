@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Tongan Food & Feasts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Share Your Thoughts</h1>
+    <p>Let's talk about Tongan food</p>
+</header>
+
+<nav>
+    <a href="homepage.html">Home</a>
+    <a href="dish.html">Traditional Dishes</a>
+    <a href="cooking.html">Cooking Methods</a>
+    <a href="celebration.html">Feasts & Culture</a>
+    <a href="nowadays.html">Food Today</a>
+    <a class="active" href="fare.html">Contact</a>
+</nav>
+
+<main>
+    <section class="hero">
+        <p class="eyebrow">Join the Conversation</p>
+        <h2>What's Your Favorite Tongan Food?</h2>
+        <p>
+            Everyone has a favorite dish or a special food memory.
+            Use the form below to share yours.
+        </p>
+    </section>
+
+    <form id="contact-form">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="favorite">Favorite Tongan Food</label>
+        <select id="favorite" name="favorite" required>
+            <option value="">Choose your favorite</option>
+            <option value="Lu Pulu">Lu Pulu</option>
+            <option value="'Ota Ika">'Ota Ika</option>
+            <option value="Faikakai">Faikakai</option>
+            <option value="Puaka Tunu">Puaka Tunu</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="message">Your Food Memory or Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about your favorite dish..." required></textarea>
+
+        <button type="submit">Send Message</button>
+
+        <p id="form-message" role="status"></p>
+    </form>
+
+    <section class="feature">
+        <h2>Food Is a Story Worth Sharing</h2>
+        <p>
+            Whether it reminds you of home, family, or a special
+            celebration, every food memory has a story behind it.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>Tongan Food & Feasts</p>
+    <p class="ai-disclosure">AI disclosure: This version was enhanced with AI assistance.</p>
+</footer>
+
+<script>
+// AI-generated JavaScript for the contact form.
+// This demo displays a confirmation but does not send or store information.
+
+document.getElementById("contact-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const message = document.getElementById("form-message");
+
+    message.textContent = "Thank you, " + name + "! Your message has been received for this demo.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
